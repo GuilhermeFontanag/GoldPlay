@@ -1,10 +1,30 @@
-/* RESET */
+/* RESET, pois ao criar o site ele ja vem pre determinado com certos valores */
 *{
-border:0;
-pading:0;
-margin:0;
-text-decoration: none;
-list-style: 0;
+    border:0;
+    pading:0;
+    margin:0;
+    text-decoration: none;
+    list-style: 0;
+    box-sizing:border-box ;
+
+}
+/* iremos definir o style guide */
+:root{
+    /* color style */
+    --color-brand: #F5B700; 
+    --color-gray: #2A2A2A;
+    --color-black: #1A1A1A;
+    --color-surface:#2A2A35;
+    --color-foreground: #F9F9F9;   
+
+    /* typograph style */
+    --font-h1:40px;
+    --font-h2:35;
+    --font-h3:25px;
+    --font-h5:20px;
+
+    --font-title: font-family: "Bebas Neue", sans-serif;
+    --font-body:  font-family: "Inter", sans-serif;
 
 
 }
